@@ -1,320 +1,320 @@
 {
-  "generatedAt": "2026-12-10T09:59:07.839Z",
+  "generatedAt": "2026-12-11T11:11:33.241Z",
   "source": "Regular-session closing prices (USD) from Stooq, or Yahoo Finance when Stooq has none. Regenerate with: npm run data:prices",
   "prices": {
     "AAPL": {
-      "close": 352.27,
-      "date": "2026-12-09",
+      "close": 341.43,
+      "date": "2026-12-10",
       "source": "Yahoo Finance"
     },
     "MSFT": {
-      "close": 457.89,
-      "date": "2026-12-09",
+      "close": 441.6,
+      "date": "2026-12-10",
       "source": "Yahoo Finance"
     },
     "GOOGL": {
-      "close": 282.54,
-      "date": "2026-12-09",
+      "close": 271.98,
+      "date": "2026-12-10",
       "source": "Yahoo Finance"
     },
     "AMZN": {
-      "close": 257.55,
-      "date": "2026-12-09",
+      "close": 249.89,
+      "date": "2026-12-10",
       "source": "Yahoo Finance"
     },
     "META": {
-      "close": 651.17,
-      "date": "2026-12-09",
+      "close": 649.34,
+      "date": "2026-12-10",
       "source": "Yahoo Finance"
     },
     "NVDA": {
-      "close": 132.82,
-      "date": "2026-12-09",
+      "close": 125.57,
+      "date": "2026-12-10",
       "source": "Yahoo Finance"
     },
     "AMD": {
-      "close": 437.85,
-      "date": "2026-12-09",
+      "close": 407.45,
+      "date": "2026-12-10",
       "source": "Yahoo Finance"
     },
     "AVGO": {
-      "close": 316.37,
-      "date": "2026-12-09",
+      "close": 322.66,
+      "date": "2026-12-10",
       "source": "Yahoo Finance"
     },
     "QCOM": {
-      "close": 160.97,
-      "date": "2026-12-09",
+      "close": 151.96,
+      "date": "2026-12-10",
       "source": "Yahoo Finance"
     },
     "TXN": {
-      "close": 284.52,
-      "date": "2026-12-09",
+      "close": 269.79,
+      "date": "2026-12-10",
       "source": "Yahoo Finance"
     },
     "CRM": {
-      "close": 174.77,
-      "date": "2026-12-09",
+      "close": 169.42,
+      "date": "2026-12-10",
       "source": "Yahoo Finance"
     },
     "ADBE": {
-      "close": 208.1,
-      "date": "2026-12-09",
+      "close": 204.02,
+      "date": "2026-12-10",
       "source": "Yahoo Finance"
     },
     "CSCO": {
-      "close": 120.57,
-      "date": "2026-12-09",
+      "close": 116.08,
+      "date": "2026-12-10",
       "source": "Yahoo Finance"
     },
     "IBM": {
-      "close": 283.59,
-      "date": "2026-12-09",
+      "close": 278.38,
+      "date": "2026-12-10",
       "source": "Yahoo Finance"
     },
     "INTU": {
-      "close": 284.44,
-      "date": "2026-12-09",
+      "close": 279.31,
+      "date": "2026-12-10",
       "source": "Yahoo Finance"
     },
     "UBER": {
-      "close": 61.57,
-      "date": "2026-12-09",
+      "close": 60.55,
+      "date": "2026-12-10",
       "source": "Yahoo Finance"
     },
     "COST": {
-      "close": 1081.25,
-      "date": "2026-12-09",
+      "close": 1066.32,
+      "date": "2026-12-10",
       "source": "Yahoo Finance"
     },
     "WMT": {
-      "close": 126.22,
-      "date": "2026-12-09",
+      "close": 124.62,
+      "date": "2026-12-10",
       "source": "Yahoo Finance"
     },
     "TGT": {
-      "close": 171.77,
-      "date": "2026-12-09",
+      "close": 164.99,
+      "date": "2026-12-10",
       "source": "Yahoo Finance"
     },
     "HD": {
-      "close": 350.62,
-      "date": "2026-12-09",
+      "close": 345.15,
+      "date": "2026-12-10",
       "source": "Yahoo Finance"
     },
     "LOW": {
-      "close": 235.15,
-      "date": "2026-12-09",
+      "close": 228.39,
+      "date": "2026-12-10",
       "source": "Yahoo Finance"
     },
     "NKE": {
-      "close": 35.25,
-      "date": "2026-12-09",
+      "close": 34.09,
+      "date": "2026-12-10",
       "source": "Yahoo Finance"
     },
     "SBUX": {
-      "close": 108.08,
-      "date": "2026-12-09",
+      "close": 104.19,
+      "date": "2026-12-10",
       "source": "Yahoo Finance"
     },
     "MCD": {
-      "close": 282.3,
-      "date": "2026-12-09",
+      "close": 283.32,
+      "date": "2026-12-10",
       "source": "Yahoo Finance"
     },
     "CMG": {
-      "close": 40.8,
-      "date": "2026-12-09",
+      "close": 39.4,
+      "date": "2026-12-10",
       "source": "Yahoo Finance"
     },
     "KO": {
-      "close": 96.08,
-      "date": "2026-12-09",
+      "close": 95.18,
+      "date": "2026-12-10",
       "source": "Yahoo Finance"
     },
     "PEP": {
-      "close": 136.46,
-      "date": "2026-12-09",
+      "close": 134.17,
+      "date": "2026-12-10",
       "source": "Yahoo Finance"
     },
     "PG": {
-      "close": 176.53,
-      "date": "2026-12-09",
+      "close": 173.73,
+      "date": "2026-12-10",
       "source": "Yahoo Finance"
     },
     "TSLA": {
-      "close": 349.02,
-      "date": "2026-12-09",
+      "close": 347.87,
+      "date": "2026-12-10",
       "source": "Yahoo Finance"
     },
     "LULU": {
-      "close": 99.64,
-      "date": "2026-12-09",
+      "close": 94.18,
+      "date": "2026-12-10",
       "source": "Yahoo Finance"
     },
     "HSY": {
-      "close": 178.28,
-      "date": "2026-12-09",
+      "close": 178.69,
+      "date": "2026-12-10",
       "source": "Yahoo Finance"
     },
     "ABNB": {
-      "close": 189.58,
-      "date": "2026-12-09",
+      "close": 184.07,
+      "date": "2026-12-10",
       "source": "Yahoo Finance"
     },
     "DIS": {
-      "close": 133.17,
-      "date": "2026-12-09",
+      "close": 132.41,
+      "date": "2026-12-10",
       "source": "Yahoo Finance"
     },
     "NFLX": {
-      "close": 59.94,
-      "date": "2026-12-09",
+      "close": 59.99,
+      "date": "2026-12-10",
       "source": "Yahoo Finance"
     },
     "CMCSA": {
-      "close": 27.17,
-      "date": "2026-12-09",
+      "close": 26.28,
+      "date": "2026-12-10",
       "source": "Yahoo Finance"
     },
     "T": {
-      "close": 22.33,
-      "date": "2026-12-09",
+      "close": 22.47,
+      "date": "2026-12-10",
       "source": "Yahoo Finance"
     },
     "VZ": {
-      "close": 48.4,
-      "date": "2026-12-09",
+      "close": 48.01,
+      "date": "2026-12-10",
       "source": "Yahoo Finance"
     },
     "TMUS": {
-      "close": 163.15,
-      "date": "2026-12-09",
+      "close": 161.43,
+      "date": "2026-12-10",
       "source": "Yahoo Finance"
     },
     "V": {
-      "close": 439.72,
-      "date": "2026-12-09",
+      "close": 430.51,
+      "date": "2026-12-10",
       "source": "Yahoo Finance"
     },
     "MA": {
-      "close": 676.7,
-      "date": "2026-12-09",
+      "close": 663.34,
+      "date": "2026-12-10",
       "source": "Yahoo Finance"
     },
     "PYPL": {
-      "close": 56.81,
-      "date": "2026-12-09",
+      "close": 54.56,
+      "date": "2026-12-10",
       "source": "Yahoo Finance"
     },
     "SPGI": {
-      "close": 474.97,
-      "date": "2026-12-09",
+      "close": 460.61,
+      "date": "2026-12-10",
       "source": "Yahoo Finance"
     },
     "MCO": {
-      "close": 498.46,
-      "date": "2026-12-09",
+      "close": 476.13,
+      "date": "2026-12-10",
       "source": "Yahoo Finance"
     },
     "JNJ": {
-      "close": 266.58,
-      "date": "2026-12-09",
+      "close": 257.19,
+      "date": "2026-12-10",
       "source": "Yahoo Finance"
     },
     "PFE": {
-      "close": 28.37,
-      "date": "2026-12-09",
+      "close": 28.05,
+      "date": "2026-12-10",
       "source": "Yahoo Finance"
     },
     "MRK": {
-      "close": 141.91,
-      "date": "2026-12-09",
+      "close": 139.48,
+      "date": "2026-12-10",
       "source": "Yahoo Finance"
     },
     "ABBV": {
-      "close": 291.54,
-      "date": "2026-12-09",
+      "close": 293.04,
+      "date": "2026-12-10",
       "source": "Yahoo Finance"
     },
     "LLY": {
-      "close": 1407.69,
-      "date": "2026-12-09",
+      "close": 1369.98,
+      "date": "2026-12-10",
       "source": "Yahoo Finance"
     },
     "UNH": {
-      "close": 359.68,
-      "date": "2026-12-09",
+      "close": 346.02,
+      "date": "2026-12-10",
       "source": "Yahoo Finance"
     },
     "ABT": {
-      "close": 105.08,
-      "date": "2026-12-09",
+      "close": 103.18,
+      "date": "2026-12-10",
       "source": "Yahoo Finance"
     },
     "AMGN": {
-      "close": 481.92,
-      "date": "2026-12-09",
+      "close": 471.67,
+      "date": "2026-12-10",
       "source": "Yahoo Finance"
     },
     "TMO": {
-      "close": 696.4,
-      "date": "2026-12-09",
+      "close": 673.88,
+      "date": "2026-12-10",
       "source": "Yahoo Finance"
     },
     "GE": {
-      "close": 346.12,
-      "date": "2026-12-09",
+      "close": 335,
+      "date": "2026-12-10",
       "source": "Yahoo Finance"
     },
     "HON": {
-      "close": 235.83,
-      "date": "2026-12-09",
+      "close": 227.16,
+      "date": "2026-12-10",
       "source": "Yahoo Finance"
     },
     "LMT": {
-      "close": 621.81,
-      "date": "2026-12-09",
+      "close": 618.35,
+      "date": "2026-12-10",
       "source": "Yahoo Finance"
     },
     "UPS": {
-      "close": 113.8,
-      "date": "2026-12-09",
+      "close": 109.23,
+      "date": "2026-12-10",
       "source": "Yahoo Finance"
     },
     "FDX": {
-      "close": 307.16,
-      "date": "2026-12-09",
+      "close": 300.02,
+      "date": "2026-12-10",
       "source": "Yahoo Finance"
     },
     "UNP": {
-      "close": 293.05,
-      "date": "2026-12-09",
+      "close": 284.58,
+      "date": "2026-12-10",
       "source": "Yahoo Finance"
     },
     "WM": {
-      "close": 244.16,
-      "date": "2026-12-09",
+      "close": 242.45,
+      "date": "2026-12-10",
       "source": "Yahoo Finance"
     },
     "RTX": {
-      "close": 205.62,
-      "date": "2026-12-09",
+      "close": 204.72,
+      "date": "2026-12-10",
       "source": "Yahoo Finance"
     },
     "XOM": {
-      "close": 163.31,
-      "date": "2026-12-09",
+      "close": 161.01,
+      "date": "2026-12-10",
       "source": "Yahoo Finance"
     },
     "CVX": {
-      "close": 212.37,
-      "date": "2026-12-09",
+      "close": 210.08,
+      "date": "2026-12-10",
       "source": "Yahoo Finance"
     },
     "COP": {
-      "close": 136.12,
-      "date": "2026-12-09",
+      "close": 135.2,
+      "date": "2026-12-10",
       "source": "Yahoo Finance"
     }
   }
