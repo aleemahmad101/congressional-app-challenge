@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T02:53:56.792Z",
+  "generatedAt": "2026-12-23T01:48:23.418Z",
   "source": "Regular-session closing prices (USD) from Stooq, or Yahoo Finance when Stooq has none. Regenerate with: npm run data:prices",
   "prices": {
     "AAPL": {
